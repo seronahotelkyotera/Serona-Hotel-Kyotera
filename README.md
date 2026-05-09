@@ -1,0 +1,2 @@
+# Serona-Hotel-Kyotera
+Hotel
